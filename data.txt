@@ -1,0 +1,3 @@
+Name : Olga
+Age : 35
+Favorite color : black
